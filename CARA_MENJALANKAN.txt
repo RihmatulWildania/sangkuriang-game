@@ -1,0 +1,33 @@
+====================================================================
+SANGKURIANG: The Legend of Tangkuban Perahu (RPG Maker MZ Edition)
+====================================================================
+
+CARA MENJALANKAN DI RPG MAKER MZ:
+1. Ekstrak file ZIP ini ke folder mana saja (misalnya Documents\RMMZ\).
+2. Buka aplikasi RPG Maker MZ.
+3. Pilih File -> Open Project...
+4. Arahkan ke folder hasil ekstrak "Sangkuriang\" lalu pilih file:
+   game.rmmzproject
+5. Setelah proyek terbuka, tekan Ctrl+R (atau klik tombol Playtest) untuk memainkan game!
+
+KONTROL GAME:
+- Mouse / Sentuh : Klik tombol menu, pilih dialog, klik & drag-and-drop puzzle.
+- Keyboard       : Tombol Arah / WASD untuk bergerak & navigasi,
+                   Enter / Spasi / Z untuk memeriksa & konfirmasi,
+                   Esc / X untuk membatalkan / lewati,
+                   Q untuk buka/tutup panel Task Check-list / Quest Tracker.
+
+ALUR PERMAINAN (SESUAI STORYBOARD):
+1. Splash Screen & Main Menu (Mulai Game, Panduan, Tentang, Keluar)
+2. Prolog Cerita (Buku cerita interaktif 4 halaman)
+3. Level 1: Eksplorasi Hutan Sunda (5 petunjuk berkilau + Tumang) -> Puzzle Pengenalan Tokoh
+4. Level 2: Rahasia Masa Lalu (Susun Urutan Cerita bergambar kronologis)
+5. Level 3: Pertemuan dengan Dayang Sumbi -> Puzzle Identitas (Bekas Luka di Kepala)
+6. Level 4: Membuat Danau & Perahu (Malam + Timer + Material + Konstruksi)
+7. Level 5: Cutscene Sinematik Legenda Tangkuban Perahu -> Ringkasan Edukasi
+8. Kuis Evaluasi (10 soal) & Layar Hasil Penghargaan + Main Lagi
+
+TIM PENGEMBANG:
+- M. Fadli Muharrom (2024010025) - Game Designer / Project Manager
+- Wahyu Rizky Saputra (2024010038) - Game Programmer / Developer
+- Rihmatul Wildania (2024010035) - UI/UX Designer / Asset Creator / Tester
